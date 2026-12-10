@@ -63,6 +63,8 @@ A simulator cannot tell you whether your cluster's audit backend is enabled, whe
 
 Use the simulator to make policy decisions visible and reviewable. Then test on a real cluster with a real backend.
 
+There is a third tool for the opposite direction: `sim/audit_policy_fuzz.py` generates a deterministic stream of synthetic events and reports what the policy *fails* to make visible — events that match no rule at all, and writes to secrets/roles/rolebindings recorded below `RequestResponse`. `--fail-on-gap` makes an invisible sensitive write a non-zero exit. With this policy the fuzzer reports two deliberate outcomes as advisories: anonymous writes stay at `Metadata` because the anonymous rule runs first, and plain reads outside the sensitive list are not audited to keep volume down. The point is not a clean report; it is that the report is generated and reviewed instead of assumed.
+
 ## Why put it in the open
 
 Audit policies are copied between clusters and teams with small edits, and each edit silently changes which events exist. A test harness that travels with the policy makes those edits reviewable. The whole thing is MIT-licensed and depends on nothing beyond PyYAML and pytest.
