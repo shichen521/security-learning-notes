@@ -20,3 +20,4 @@
 
 - SigmaHQ 规则 PR：[#6732](https://github.com/SigmaHQ/sigma/pull/6732)（K8s 匿名请求）、[#6736](https://github.com/SigmaHQ/sigma/pull/6736)（Kerberos S4U）、[#6739](https://github.com/SigmaHQ/sigma/pull/6739)（K8s nodes/proxy）
 - 检测文章仓：[detection-notes](https://github.com/shichen521/detection-notes)
+- 工具/规则仓：[pe-triage](https://github.com/shichen521/pe-triage)（二进制分诊）、[semgrep-csharp-rules](https://github.com/shichen521/semgrep-csharp-rules)（C# 规则）、[k8s-audit-detections](https://github.com/shichen521/k8s-audit-detections)（K8s 审计检测 + 模拟器）
