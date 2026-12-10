@@ -31,7 +31,7 @@ One conservative choice is worth calling out: a policy entry without a subresour
 
 ## Tests instead of review comments
 
-The repository ships eight `pytest` tests over a synthetic event log:
+The repository ships eleven `pytest` tests over a synthetic event log:
 
 - anonymous reads are audited at `Metadata` by rule 0;
 - anonymous writes match rule 0 too, not the write rule below it;
@@ -40,9 +40,12 @@ The repository ships eight `pytest` tests over a synthetic event log:
 - a plain pod list is not audited at all (`None`);
 - a write to an unlisted resource falls back to `Metadata` (rule 3);
 - deleting an RBAC object is captured by the sensitive-write rule;
-- `pods/exec` matches the `pods` entry conservatively.
+- `pods/exec` matches the `pods` entry conservatively;
+- events whose stage is listed in `omitStages` are reported as `OMITTED`;
+- a `resourceNames` entry only matches the named object;
+- an entry with wildcard group/resource matches any resource.
 
-Eight tests are not a security control. They are a change-detection harness: any future edit that flips an event from `RequestResponse` to `Metadata`, or from audited to invisible, fails the suite and shows exactly which event changed. That is the same idea as unit tests for authorization rules, applied to the audit configuration itself.
+Eleven tests are not a security control. They are a change-detection harness: any future edit that flips an event from `RequestResponse` to `Metadata`, or from audited to invisible, fails the suite and shows exactly which event changed. That is the same idea as unit tests for authorization rules, applied to the audit configuration itself.
 
 Run it with:
 
