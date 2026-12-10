@@ -10,6 +10,7 @@
 | [一条检测规则怎么走到上游](articles/rule-to-upstream-pr.md) | 本地验证 → 规则要素 → 推送/开 PR 的三条路 → 首次贡献 CI 门 | SigmaHQ 规则仓与三个真实 PR |
 | [离线复现 SigmaHQ 规则校验](articles/offline-sigma-ci-replication.md) | 无 CI 权限时本地复现上游校验 | 本机 sigma-cli 4.1.2 / validators 0.21.0 输出 |
 | [Kubernetes 审计策略模拟器](articles/05-k8s-audit-policy.md) | 策略 first-match、三类静默失败、离线模拟器 | 21 条单测 + fuzz 缺口报告 |
+| [DCSync：复制 API 滥用检测](articles/07-dcsync-detection.md) | DRSUAPI `DsGetNCChanges`、三复制权 GUID、4662 SACL 前提与 Subject 允许清单、机器账户 lookalike、盲区 | 合成 4662 事件 + 三权 GUID 对照 |
 | [给 OWASP CheatSheetSeries 提 PR 的三个坑](articles/06-owasp-cheatsheet-pr.md) | AI 披露闸门、默认分支、单文件范围 | 两次真实提交（#3189 被关 / #3191 进 review） |
 
 ## 使用与授权
