@@ -12,6 +12,7 @@
 | [Kubernetes 审计策略 as code](articles/05-k8s-audit-policy.md) | 审计策略的 first-match、三类静默失败、模拟器与 22 个单测 | 自写模拟器 + pytest 22 条；fuzz 缺口报告 |
 | [给 OWASP CheatSheetSeries 提 PR 的三个坑](articles/06-owasp-cheatsheet-pr.md) | pr-gate 的 AI 披露闸门（#3189 被自动关）、默认分支 master、维护者要的单文件与少而准 | 真实提交：#3189 关闭 / #3191 在 review |
 | [DCSync：复制 API 滥用检测](articles/07-dcsync-detection.md) | DRSUAPI/DsGetNCChanges、三复制权 GUID、4662 的 SACL 前提与 Subject 允许清单、机器账户 lookalike、盲区 | 合成 4662 事件 + 三权 GUID 对照；detection-notes 第 6 篇英文版 |
+| [Kubernetes 审计日志的六个盲区](articles/08-k8s-audit-blindspots.md) | `None` 吞事件、nodes/proxy 假只读、子资源、per-rule omitStages、模拟身份字段、日志量风险 | 与英文版 08 同结构；模拟器/清单实坑 |
 | [Kubernetes 审计策略模拟器](articles/k8s-audit-policy-simulator.md) | 模拟器的设计与实现：first-match、resourceNames、pods 保守匹配、omitStages（per-rule） | `sim/` 源码 + 22 个测试；policy-cookbook 4/4 实测 |
 
 ## 使用与授权
