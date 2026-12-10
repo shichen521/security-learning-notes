@@ -8,6 +8,8 @@
 |---|---|---|
 | [Kerberos S4U2Self 滥用与检测](articles/s4u2self-abuse-detection.md) | 协议转移为何危险、4769 里哪个字段是信号、一条可落地的 Sigma 规则 | 自建 Windows Server 2022 域控 `corp.test` 的 Security.evtx（真实 4769 事件） |
 | [一条检测规则怎么走到上游](articles/rule-to-upstream-pr.md) | 本地验证 → 规则要素 → 推送/开 PR 的三条路 → 首次贡献 CI 门 | SigmaHQ 规则仓与三个真实 PR |
+| [离线复现 SigmaHQ 规则校验](articles/offline-sigma-ci-replication.md) | 无 CI 权限时本地复现上游校验 | 本机 sigma-cli 4.1.2 / validators 0.21.0 输出 |
+| [Kubernetes 审计策略模拟器](articles/05-k8s-audit-policy.md) | 策略 first-match、三类静默失败、离线模拟器 | 21 条单测 + fuzz 缺口报告 |
 
 ## 使用与授权
 
