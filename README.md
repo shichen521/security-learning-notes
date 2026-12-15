@@ -15,6 +15,7 @@
 | [Kubernetes 审计日志的六个盲区](articles/08-k8s-audit-blindspots.md) | `None` 吞事件、nodes/proxy 假只读、子资源、per-rule omitStages、模拟身份字段、日志量风险 | 与英文版 08 同结构；模拟器/清单实坑 |
 | [Kubernetes 审计策略模拟器](articles/k8s-audit-policy-simulator.md) | 模拟器的设计与实现：first-match、resourceNames、pods 保守匹配、omitStages（per-rule） | `sim/` 源码 + 22 个测试；policy-cookbook 4/4 实测 |
 | [S4U 委派滥用：4769 里真正该看的是什么](articles/09-s4u-delegation-detection.md) | 4769 字段取舍、S4U2Self/S4U2Proxy 足迹、TransmittedServices 字段名坑与一条 Sigma 规则 | 真实 WS2022 域控 Security.evtx（30 条 4768/4769）；SigmaHQ PR #6736 |
+| [H2.TE 降级走私：43 字节让后端多出一条 /admin 请求](articles/10-h2te-downgrade-smuggling.md) | HTTP/2 降级时逐跳头未清理→H1.1 后端走私；hyper-h2 两层拦截与靶场补丁 | `shichen521/http-smuggling-tecl-lab`（6 变体 19 断言）；RFC 9113 |
 
 ## 使用与授权
 
