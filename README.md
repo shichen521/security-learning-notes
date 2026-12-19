@@ -17,6 +17,9 @@
 | [S4U 委派滥用：4769 里真正该看的是什么](articles/09-s4u-delegation-detection.md) | 4769 字段取舍、S4U2Self/S4U2Proxy 足迹、TransmittedServices 字段名坑与一条 Sigma 规则 | 真实 WS2022 域控 Security.evtx（30 条 4768/4769）；SigmaHQ PR #6736 |
 | [H2.TE 降级走私：43 字节让后端多出一条 /admin 请求](articles/10-h2te-downgrade-smuggling.md) | HTTP/2 降级时逐跳头未清理→H1.1 后端走私；hyper-h2 两层拦截与靶场补丁 | `shichen521/http-smuggling-tecl-lab`（6 变体 19 断言）；RFC 9113 |
 | [从 stripped 二进制到符号恢复：6 个可复现逆向实验](articles/11-reverse-labs-six-experiments.md) | XOR 表、LD_PRELOAD I/O hook、meet-in-the-middle、zlib patch diff、Go pclntab、stripped crackme | `shichen521/re-labs`（6 个合成 lab + WSL 冒烟） |
+| [AD 攻击图：最小割与必断节点](articles/12-ad-attack-graph-mincut.md) | Menger 定理、全部最小割枚举、防御排序；合成脱敏域图 13 节点 / 15 边 | 本地 `tools/attack-graph` 实跑（k_node=2，16 个最小点割）；合成数据 |
+| [小样本 SAST 评测：召回与误报的置信区间](articles/13-sast-mini-ci-calibration.md) | 4 语言 10 文件，Wilson 95% CI，记录漏报文件 | 本地 `tools/sast-mini` 实跑（recall 0.80 [0.38,0.96]，FPR 0 [0,0.43]，Java IDOR 漏报） |
+| [k3s RBAC 权限图：两条提权路径与最小割](articles/14-k3s-rbac-graph-mincut.md) | SA→节点 kubeconfig / SA→admin token 两条独立路径，8 个最小点割与成组修复 | `exp6_k3s_rbac_graph.py` 实跑（k=2，EXP6: PASS）；合成攻击图 |
 
 ## 使用与授权
 
